@@ -2,7 +2,7 @@
     "manifest_version": 3,
     "name": "ReelSnap - Instagram Video & Audio Downloader",
     "version": "2.0",
-    "description": "Snap, Save, Enjoy! Download Instagram Reels, Videos (MP4) and Audio (MP3) instantly. One-click downloads, private, no login required.",
+    "description": "Download Instagram Reels, Videos (MP4) and Audio (MP3) instantly. One-click downloads, private, no login required.",
     "default_locale": "en",
     "permissions": [
         "storage",
@@ -58,4 +58,5 @@
             ]
         }
     ]
+
 }
