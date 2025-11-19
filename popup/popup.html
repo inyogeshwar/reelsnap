@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="../assets/icon48.png" class="logo" alt="Logo">
+            <h1 id="appTitle">ReelSnap</h1>
+        </div>
+
+        <!-- State: On Instagram -->
+        <div id="instagramState" class="card hidden">
+            <p class="status-text" id="statusActive">Ready to download! Look for the download buttons on Reels.</p>
+            <button id="downloadBtn" class="btn btn-primary hidden">Download Current Reel</button>
+        </div>
+
+        <!-- State: Not on Instagram -->
+        <div id="notInstagramState" class="card">
+            <p class="status-text" id="statusInactive">Go to Instagram to start downloading Reels.</p>
+            <a href="https://www.instagram.com/reels/" target="_blank" class="btn btn-primary" id="goBtn">Go to
+                Instagram</a>
+        </div>
+
+        <div class="footer">
+            v2.0 • <span id="rateUs">Rate Us</span>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>

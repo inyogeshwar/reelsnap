@@ -1,0 +1,30 @@
+{
+    "app_name": {
+        "message": "ReelSnap",
+        "description": "The name of the extension"
+    },
+    "app_desc": {
+        "message": "Download Instagram Reels and Videos with one click.",
+        "description": "The description of the extension"
+    },
+    "dw_err": {
+        "message": "Download failed. Please try again.",
+        "description": "Error message displayed when a download fails."
+    },
+    "status_active": {
+        "message": "Ready to download! Look for the download buttons on Reels.",
+        "description": "Popup status when on Instagram"
+    },
+    "status_inactive": {
+        "message": "Go to Instagram to start downloading Reels.",
+        "description": "Popup status when not on Instagram"
+    },
+    "go_btn": {
+        "message": "Go to Instagram",
+        "description": "Button text to open Instagram"
+    },
+    "rate_us": {
+        "message": "Rate Us",
+        "description": "Link to rate the extension"
+    }
+}

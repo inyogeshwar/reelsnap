@@ -1,0 +1,61 @@
+{
+    "manifest_version": 3,
+    "name": "ReelSnap - Instagram Video & Audio Downloader",
+    "version": "2.0",
+    "description": "Snap, Save, Enjoy! Download Instagram Reels, Videos (MP4) and Audio (MP3) instantly. One-click downloads, private, no login required.",
+    "default_locale": "en",
+    "permissions": [
+        "storage",
+        "downloads",
+        "scripting",
+        "activeTab",
+        "cookies",
+        "webRequest",
+        "offscreen"
+    ],
+    "host_permissions": [
+        "*://*.instagram.com/*",
+        "*://*.cdninstagram.com/*"
+    ],
+    "action": {
+        "default_popup": "popup/popup.html",
+        "default_icon": {
+            "16": "assets/icon16.png",
+            "48": "assets/icon48.png",
+            "128": "assets/icon128.png"
+        }
+    },
+    "icons": {
+        "16": "assets/icon16.png",
+        "48": "assets/icon48.png",
+        "128": "assets/icon128.png"
+    },
+    "background": {
+        "service_worker": "scripts/background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.instagram.com/*"
+            ],
+            "js": [
+                "scripts/content.js"
+            ],
+            "css": [
+                "styles/content.css"
+            ],
+            "run_at": "document_end"
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "assets/*.svg",
+                "assets/*.png"
+            ],
+            "matches": [
+                "*://*.instagram.com/*"
+            ]
+        }
+    ]
+}

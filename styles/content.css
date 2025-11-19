@@ -1,0 +1,284 @@
+body .fr_dw {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+}
+
+body .fr_reels_root,
+body .fr_dw {
+    z-index: 2;
+    cursor: pointer;
+}
+
+body .fr_reels_root.mini,
+body .fr_dw.mini {
+    position: absolute;
+    z-index: 2;
+}
+
+body .fr_reels_root.mini button,
+body .fr_dw.mini button {
+    position: relative;
+}
+
+body .fr_reels_root.visible,
+body .fr_dw.visible {
+    display: flex;
+}
+
+body .fr_reels_root .done .icon,
+body .fr_dw .done .icon {
+    background: url('chrome-extension://__MSG_@@extension_id__/assets/success_full.svg') no-repeat !important;
+}
+
+body .fr_reels_root .err .icon,
+body .fr_dw .err .icon {
+    background: url('chrome-extension://__MSG_@@extension_id__/assets/error_full.svg') no-repeat !important;
+}
+
+body .fr_reels_root .err:hover>.tooltip,
+body .fr_dw .err:hover>.tooltip {
+    display: flex;
+}
+
+body .fr_reels_root .err .tooltip,
+body .fr_dw .err .tooltip {
+    display: none;
+    content: '';
+    background: grey;
+    position: absolute;
+    z-index: 5;
+    top: 120%;
+    width: 120px;
+    height: 20px;
+    font-size: 12px;
+}
+
+body .fr_reels_root .err .tooltip::after,
+body .fr_dw .err .tooltip::after {
+    width: 0;
+    height: 0;
+    content: '';
+    border-width: 0 6px 9px;
+    top: -40%;
+    position: absolute;
+    left: 10%;
+    border-style: solid;
+    border-color: transparent transparent grey transparent;
+    transform: rotate(0deg);
+}
+
+body .fr_reels_root .fr-button,
+body .fr_dw .fr-button {
+    width: 45px;
+    height: 45px;
+    background: transparent;
+    cursor: pointer;
+    border: none;
+    padding: 0;
+    position: relative;
+}
+
+body .fr_reels_root .fr-button .loader,
+body .fr_dw .fr-button .loader {
+    display: none;
+    /* Hidden by default */
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    background: url('chrome-extension://__MSG_@@extension_id__/assets/loader_bg.svg') no-repeat;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+body .fr_reels_root .fr-button.loading .loader,
+body .fr_dw .fr-button.loading .loader {
+    display: flex;
+}
+
+body .fr_reels_root .fr-button.loading .icon,
+body .fr_dw .fr-button.loading .icon {
+    display: none;
+}
+
+body .fr_reels_root .fr-button .loader .dot-wrapper,
+body .fr_dw .fr-button .loader .dot-wrapper {
+    width: 15px;
+    height: auto;
+    position: relative;
+    font-size: 3px;
+    margin: 0;
+}
+
+body .fr_reels_root .fr-button .loader .dot,
+body .fr_dw .fr-button .loader .dot {
+    width: 1em;
+    height: 1em;
+    border-radius: 0.5em;
+    background: #00C2C5;
+    position: absolute;
+    animation-duration: 0.5s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+}
+
+body .fr_reels_root .fr-button .loader .dot1,
+body .fr_dw .fr-button .loader .dot1,
+body .fr_reels_root .fr-button .loader .dot2,
+body .fr_dw .fr-button .loader .dot2 {
+    left: 0;
+}
+
+body .fr_reels_root .fr-button .loader .dot3,
+body .fr_dw .fr-button .loader .dot3 {
+    left: 1.5em;
+}
+
+body .fr_reels_root .fr-button .loader .dot4,
+body .fr_dw .fr-button .loader .dot4 {
+    left: 3em;
+}
+
+body .fr_reels_root .fr-button .loader .dot1,
+body .fr_dw .fr-button .loader .dot1 {
+    animation-name: show;
+}
+
+body .fr_reels_root .fr-button .loader .dot2,
+body .fr_dw .fr-button .loader .dot2,
+body .fr_reels_root .fr-button .loader .dot3,
+body .fr_dw .fr-button .loader .dot3 {
+    animation-name: shift;
+}
+
+body .fr_reels_root .fr-button .loader .dot4,
+body .fr_dw .fr-button .loader .dot4 {
+    animation-name: remove;
+}
+
+@keyframes show {
+    from {
+        transform: scale(0.001);
+    }
+
+    to {
+        transform: scale(1);
+    }
+}
+
+@keyframes remove {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(0.001);
+    }
+}
+
+@keyframes shift {
+    to {
+        transform: translateX(1.5em);
+    }
+}
+
+body .fr_reels_root .icon,
+body .fr_dw .icon {
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+body .fr_reels_root .fr_audio .icon,
+body .fr_dw .fr_audio .icon {
+    background: url('chrome-extension://__MSG_@@extension_id__/assets/audio_full.svg') no-repeat;
+}
+
+body .fr_reels_root .fr_video,
+body .fr_dw .fr_video {
+    margin-bottom: inherit;
+}
+
+body .fr_reels_root .fr_video .icon,
+body .fr_dw .fr_video .icon {
+    background: url('chrome-extension://__MSG_@@extension_id__/assets/video_full.svg') no-repeat;
+}
+
+body *:hover>.fr_dw {
+    display: flex;
+}
+
+body .fr-lf {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    z-index: 5555;
+    right: 10px;
+    bottom: -45px;
+}
+
+body .fr-lf .top {
+    background: url('chrome-extension://__MSG_@@extension_id__/assets/lf-title.svg') no-repeat;
+    width: 280px;
+    background-size: contain;
+    height: 56px;
+}
+
+body .fr-lf .bottom {
+    width: 280px;
+    height: 180px;
+    background: url('chrome-extension://__MSG_@@extension_id__/assets/lf-bg.svg') no-repeat;
+    background-size: contain;
+}
+
+body .fr-lf .main {
+    /*width: 222px;*/
+    display: flex;
+    flex-direction: column;
+    /*justify-content: center;*/
+    align-items: center;
+    margin-top: 10px;
+    background-size: contain;
+}
+
+body .fr-lf .main .descr {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 255px;
+    background-size: contain;
+    height: 27px;
+    background: url('chrome-extension://__MSG_@@extension_id__/assets/lf-txt.svg') no-repeat;
+}
+
+body .fr-lf .main .stars-root {
+    display: flex;
+    flex-direction: row;
+    margin-top: 5px;
+}
+
+body .fr-lf .main [class^=star-] {
+    width: 36px;
+    height: 36px;
+    display: inline-block;
+    vertical-align: middle;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: contain;
+    transition: all 0.2s linear;
+    cursor: pointer;
+}
+
+body .fr-lf .main .star-empty {
+    background: url('chrome-extension://__MSG_@@extension_id__/assets/star-0.svg') no-repeat;
+    background-size: contain;
+}
+
+body .fr-lf .main .star-full {
+    background: url('chrome-extension://__MSG_@@extension_id__/assets/star-1.svg') no-repeat;
+    background-size: contain;
+}

@@ -1,0 +1,23 @@
+{
+    "app_name": {
+        "message": "ReelSnap"
+    },
+    "app_desc": {
+        "message": "Descarga Reels y videos de Instagram con un solo clic."
+    },
+    "dw_err": {
+        "message": "Error en la descarga. Inténtalo de nuevo."
+    },
+    "status_active": {
+        "message": "¡Listo para descargar! Busca los botones de descarga en los Reels."
+    },
+    "status_inactive": {
+        "message": "Ve a Instagram para comenzar a descargar Reels."
+    },
+    "go_btn": {
+        "message": "Ir a Instagram"
+    },
+    "rate_us": {
+        "message": "Califícanos"
+    }
+}

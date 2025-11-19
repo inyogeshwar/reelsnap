@@ -1,0 +1,28 @@
+<svg width="280" height="56" viewBox="0 0 280 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="280" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Rounded rectangle background -->
+  <rect width="280" height="56" rx="8" fill="url(#bgGradient)"/>
+  
+  <!-- Camera shutter/snap icon -->
+  <g transform="translate(16, 14)">
+    <!-- Outer circle -->
+    <circle cx="14" cy="14" r="13" stroke="white" stroke-width="2" fill="none"/>
+    <!-- Inner shutter segments -->
+    <path d="M14 6 L14 22 M6 14 L22 14 M9 9 L19 19 M19 9 L9 19" stroke="white" stroke-width="1.5" opacity="0.6"/>
+    <!-- Play button in center -->
+    <path d="M12 10 L12 18 L18 14 Z" fill="white"/>
+  </g>
+  
+  <!-- Text: REELSNAP -->
+  <text x="50" y="28" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white">REELSNAP</text>
+  
+  <!-- Tagline -->
+  <text x="50" y="42" font-family="Arial, sans-serif" font-size="9" fill="white" opacity="0.9">Video & Audio Downloader for Instagram</text>
+</svg>
